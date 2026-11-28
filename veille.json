@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:40+00:00",
+ "updated": "2026-11-28T19:56+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,12 @@
   }
  ],
  "items": [
+  {
+   "title": "Boris Vujčić: Interview with Kurier",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+   "source": "BCE",
+   "date": "2026-11-28T08:00+00:00"
+  },
   {
    "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
@@ -106,12 +112,6 @@
    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261116~db374b56ab.en.html",
    "source": "BCE",
    "date": "2026-11-16T08:30+00:00"
-  },
-  {
-   "title": "Isabel Schnabel: Made in Europe",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261113~3883f1f187.en.html",
-   "source": "BCE",
-   "date": "2026-11-13T07:20+00:00"
   },
   {
    "title": "Révision du règlement MiCA : Les autorités françaises publient leurs propositions conjointes",

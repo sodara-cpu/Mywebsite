@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:10+00:00",
+ "updated": "2026-12-03T07:04+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,42 @@
   }
  ],
  "items": [
+  {
+   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "source": "BCE",
+   "date": "2026-12-02T17:30+00:00"
+  },
+  {
+   "title": "Philip R. Lane: Interview with Die Zeit",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+   "source": "BCE",
+   "date": "2026-12-02T16:00+00:00"
+  },
+  {
+   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+   "source": "BCE",
+   "date": "2026-12-02T15:00+00:00"
+  },
+  {
+   "title": "ECB publishes new digital euro progress report",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "source": "BCE",
+   "date": "2026-12-02T09:00+00:00"
+  },
+  {
+   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "source": "BCE",
+   "date": "2026-12-02T08:40+00:00"
+  },
+  {
+   "title": "Les crypto-actifs : un investissement de plus en plus présent dans le portefeuille des Français",
+   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/les-crypto-actifs-un-investissement-de-plus-en-plus-present-dans-le-portefeuille-des-francais#xts=607212&at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
+   "source": "AMF",
+   "date": "2026-12-02T08:26+00:00"
+  },
   {
    "title": "Piero Cipollone: Interview with The Banker",
    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
@@ -78,40 +114,10 @@
    "date": "2026-11-24T08:15+00:00"
   },
   {
-   "title": "Philip R. Lane: Climate change and monetary policy",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-   "source": "BCE",
-   "date": "2026-11-23T14:30+00:00"
-  },
-  {
-   "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-   "source": "BCE",
-   "date": "2026-11-23T10:00+00:00"
-  },
-  {
-   "title": "Christine Lagarde: Acting in time",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html",
-   "source": "BCE",
-   "date": "2026-11-20T08:30+00:00"
-  },
-  {
    "title": "La Commission des sanctions de l’AMF sanctionne Auris Gestion et deux de ses dirigeants, pour un montant total de 700 000 euros, pour des manquements à leurs obligations professionnelles",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-sanctionne-auris-gestion-et-deux-de-ses-dirigeants-pour-un#xts=607212&at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
    "date": "2026-11-20T08:07+00:00"
-  },
-  {
-   "title": "Boris Vujčić: Financial Stability Review - November 2026",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
-   "source": "BCE",
-   "date": "2026-11-18T09:00+00:00"
-  },
-  {
-   "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-   "source": "BCE",
-   "date": "2026-11-18T09:00+00:00"
   },
   {
    "title": "Révision du règlement MiCA : Les autorités françaises publient leurs propositions conjointes",
@@ -184,12 +190,6 @@
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-met-en-garde-le-public-contre-plusieurs-acteurs-qui-proposent-dinvestir-dans-des-offres-en-1#xts=607212&at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
    "date": "2026-07-08T10:03+00:00"
-  },
-  {
-   "title": "Crypto-actifs : la fin de la période de transition entre la loi Pacte et le règlement européen MiCA consacre un nouveau rôle pour l'AMF",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/crypto-actifs-la-fin-de-la-periode-de-transition-entre-la-loi-pacte-et-le-reglement-europeen-mica#xts=607212&at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-07-06T08:20+00:00"
   }
  ],
  "indicators": [
@@ -201,9 +201,9 @@
   },
   {
    "id": "y10",
-   "value": 3.3090142346,
-   "period": "2026-11-30",
-   "prev": 3.3050886662
+   "value": 3.3454382362,
+   "period": "2026-12-01",
+   "prev": 3.3090142346
   },
   {
    "id": "hicp",
@@ -213,9 +213,9 @@
   },
   {
    "id": "eurusd",
-   "value": 1.0907,
-   "period": "2026-12-01",
-   "prev": 1.0894
+   "value": 1.0856,
+   "period": "2026-12-02",
+   "prev": 1.0907
   }
  ]
 }

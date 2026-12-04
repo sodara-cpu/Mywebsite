@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:51+00:00",
+ "updated": "2026-12-04T20:44+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,18 @@
   }
  ],
  "items": [
+  {
+   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "source": "BCE",
+   "date": "2026-12-04T13:00+00:00"
+  },
+  {
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "source": "BCE",
+   "date": "2026-12-04T08:15+00:00"
+  },
   {
    "title": "L'AMF rend publique la transmission au Parquet national financier d’un rapport d’enquête sur l’information financière et le marché du titre SOLUTIONS 30",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-rend-publique-la-transmission-au-parquet-national-financier-dun-rapport-denquete-sur?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
@@ -102,18 +114,6 @@
    "date": "2026-11-25T17:30+00:00"
   },
   {
-   "title": "Card payments edge past cash in shops; euro area consumers want both",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-   "source": "BCE",
-   "date": "2026-11-25T10:00+00:00"
-  },
-  {
-   "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-   "source": "BCE",
-   "date": "2026-11-24T11:00+00:00"
-  },
-  {
    "title": "L'IA, la cybersécurité et la géopolitique, ainsi que la parité dans les instances de gouvernance, au cœur de l’édition 2026 du rapport annuel de l’AMF sur le gouvernement d’entreprise",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
@@ -201,9 +201,9 @@
   },
   {
    "id": "y10",
-   "value": 3.3477785347,
-   "period": "2026-12-02",
-   "prev": 3.3454382362
+   "value": 3.3089393307,
+   "period": "2026-12-03",
+   "prev": 3.3477785347
   },
   {
    "id": "hicp",
@@ -213,9 +213,9 @@
   },
   {
    "id": "eurusd",
-   "value": 1.0827,
-   "period": "2026-12-03",
-   "prev": 1.0856
+   "value": 1.0801,
+   "period": "2026-12-04",
+   "prev": 1.0827
   }
  ]
 }

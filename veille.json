@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:54+00:00",
+ "updated": "2026-12-08T18:11+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,24 @@
   }
  ],
  "items": [
+  {
+   "title": "Protection des investisseurs : plusieurs mises en examen à la suite d’un signalement de l'AMF",
+   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/protection-des-investisseurs-plusieurs-mises-en-examen-la-suite-dun-signalement-de-lamf?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
+   "source": "AMF",
+   "date": "2026-12-08T15:07+00:00"
+  },
+  {
+   "title": "Baromètre AMF 2026 : l'engouement pour l'investissement se confirme, les arnaques s'intensifient",
+   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/barometre-amf-2026-lengouement-pour-linvestissement-se-confirme-les-arnaques-sintensifient?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
+   "source": "AMF",
+   "date": "2026-12-08T08:18+00:00"
+  },
+  {
+   "title": "Philip R. Lane: Interview with Le Monde",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "source": "BCE",
+   "date": "2026-12-08T07:30+00:00"
+  },
   {
    "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
@@ -108,12 +126,6 @@
    "date": "2026-11-26T12:30+00:00"
   },
   {
-   "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-   "source": "BCE",
-   "date": "2026-11-25T17:30+00:00"
-  },
-  {
    "title": "L'IA, la cybersécurité et la géopolitique, ainsi que la parité dans les instances de gouvernance, au cœur de l’édition 2026 du rapport annuel de l’AMF sur le gouvernement d’entreprise",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
@@ -178,18 +190,6 @@
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-sanctionne-une-societe-de-gestion-de-portefeuille-et-deux-de-ses?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
    "date": "2026-07-22T13:04+00:00"
-  },
-  {
-   "title": "De la conception à la mise en œuvre : l'AFM et l'AMF identifient cinq leviers pour favoriser une supervision européenne efficace des marchés de capitaux",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/de-la-conception-la-mise-en-oeuvre-lafm-et-lamf-identifient-cinq-leviers-pour-favoriser-une?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-07-22T07:11+00:00"
-  },
-  {
-   "title": "L'AMF et l'ACPR mettent en garde le public contre plusieurs acteurs proposant en France des investissements sur le marché des devises non régulé (Forex) et sur des produits dérivés sur crypto-actifs, sans y être autorisé",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-et-lacpr-mettent-en-garde-le-public-contre-plusieurs-acteurs-proposant-en-france-des-1?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-07-09T12:30+00:00"
   }
  ],
  "indicators": [
@@ -201,9 +201,9 @@
   },
   {
    "id": "y10",
-   "value": 3.2650067122,
-   "period": "2026-12-04",
-   "prev": 3.3089393307
+   "value": 3.2558559336,
+   "period": "2026-12-07",
+   "prev": 3.2650067122
   },
   {
    "id": "hicp",

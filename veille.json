@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:41+00:00",
+ "updated": "2026-12-09T20:45+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,12 @@
   }
  ],
  "items": [
+  {
+   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "source": "BCE",
+   "date": "2026-12-09T17:30+00:00"
+  },
   {
    "title": "Protection des investisseurs : plusieurs mises en examen à la suite d’un signalement de l'AMF",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/protection-des-investisseurs-plusieurs-mises-en-examen-la-suite-dun-signalement-de-lamf?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
@@ -120,12 +126,6 @@
    "date": "2026-11-27T09:00+00:00"
   },
   {
-   "title": "Meeting of 28-29 October 2026",
-   "link": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "source": "BCE",
-   "date": "2026-11-26T12:30+00:00"
-  },
-  {
    "title": "L'IA, la cybersécurité et la géopolitique, ainsi que la parité dans les instances de gouvernance, au cœur de l’édition 2026 du rapport annuel de l’AMF sur le gouvernement d’entreprise",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
@@ -201,9 +201,9 @@
   },
   {
    "id": "y10",
-   "value": 3.2558559336,
-   "period": "2026-12-07",
-   "prev": 3.2650067122
+   "value": 3.2292059518,
+   "period": "2026-12-08",
+   "prev": 3.2558559336
   },
   {
    "id": "hicp",
@@ -213,9 +213,9 @@
   },
   {
    "id": "eurusd",
-   "value": 1.0846,
-   "period": "2026-12-08",
-   "prev": 1.0865
+   "value": 1.088,
+   "period": "2026-12-09",
+   "prev": 1.0846
   }
  ]
 }

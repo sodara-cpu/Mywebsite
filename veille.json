@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:45+00:00",
+ "updated": "2026-12-10T14:23+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,18 @@
   }
  ],
  "items": [
+  {
+   "title": "Gestion d'actifs : l'AMF poursuit ses initiatives pour renforcer la compétitivité de la Place financière française",
+   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/gestion-dactifs-lamf-poursuit-ses-initiatives-pour-renforcer-la-competitivite-de-la-place-financiere?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
+   "source": "AMF",
+   "date": "2026-12-10T07:28+00:00"
+  },
+  {
+   "title": "Frank Elderson: Interview with Milano Finanza",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "source": "BCE",
+   "date": "2026-12-10T07:00+00:00"
+  },
   {
    "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
@@ -120,12 +132,6 @@
    "date": "2026-11-27T14:00+00:00"
   },
   {
-   "title": "ECB Consumer Expectations Survey results – October 2026",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-   "source": "BCE",
-   "date": "2026-11-27T09:00+00:00"
-  },
-  {
    "title": "L'IA, la cybersécurité et la géopolitique, ainsi que la parité dans les instances de gouvernance, au cœur de l’édition 2026 du rapport annuel de l’AMF sur le gouvernement d’entreprise",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
@@ -184,12 +190,6 @@
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-sanctionne-un-conseiller-en-investissements-financiers-et-ses-1?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
    "date": "2026-07-23T12:02+00:00"
-  },
-  {
-   "title": "La Commission des sanctions de l’AMF sanctionne une société de gestion de portefeuille et deux de ses dirigeants pour des manquements à leurs obligations professionnelles et met hors de cause deux autres dirigeants",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-sanctionne-une-societe-de-gestion-de-portefeuille-et-deux-de-ses?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-07-22T13:04+00:00"
   }
  ],
  "indicators": [
@@ -201,9 +201,9 @@
   },
   {
    "id": "y10",
-   "value": 3.2292059518,
-   "period": "2026-12-08",
-   "prev": 3.2558559336
+   "value": 3.2302020903,
+   "period": "2026-12-09",
+   "prev": 3.2292059518
   },
   {
    "id": "hicp",

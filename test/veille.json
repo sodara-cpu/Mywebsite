@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:47+00:00",
+ "updated": "2026-12-15T10:00+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,24 @@
   }
  ],
  "items": [
+  {
+   "title": "Plan d'action « Femmes et investissement » l’AMF dévoile les résultats de ses études sur les freins et les leviers de l’investissement des femmes",
+   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/plan-daction-femmes-et-investissement-lamf-devoile-les-resultats-de-ses-etudes-sur-les-freins-et-les?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
+   "source": "AMF",
+   "date": "2026-12-15T08:34+00:00"
+  },
+  {
+   "title": "ECB selects design for new euro banknotes",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "source": "BCE",
+   "date": "2026-12-14T16:40+00:00"
+  },
+  {
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "source": "BCE",
+   "date": "2026-12-14T15:00+00:00"
+  },
   {
    "title": "La Commission des sanctions de l'AMF sanctionne un conseiller en investissements financiers et son dirigeant pour un montant total de 380 000 euros",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-sanctionne-un-conseiller-en-investissements-financiers-et-son-14?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
@@ -126,18 +144,6 @@
    "date": "2026-11-30T10:00+00:00"
   },
   {
-   "title": "Boris Vujčić: Interview with Kurier",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "source": "BCE",
-   "date": "2026-11-28T08:00+00:00"
-  },
-  {
-   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-   "source": "BCE",
-   "date": "2026-11-27T14:00+00:00"
-  },
-  {
    "title": "L'IA, la cybersécurité et la géopolitique, ainsi que la parité dans les instances de gouvernance, au cœur de l’édition 2026 du rapport annuel de l’AMF sur le gouvernement d’entreprise",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
@@ -184,12 +190,6 @@
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-procede-deux-nouvelles-nominations-au-sein-de-son-comite-executif?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
    "date": "2026-10-01T06:00+00:00"
-  },
-  {
-   "title": "Le médiateur publie son rapport annuel 2025",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/le-mediateur-publie-son-rapport-annuel-2025?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-09-10T10:10+00:00"
   }
  ],
  "indicators": [
@@ -201,9 +201,9 @@
   },
   {
    "id": "y10",
-   "value": 3.2006675018,
-   "period": "2026-12-10",
-   "prev": 3.2302020903
+   "value": 3.1660627265,
+   "period": "2026-12-11",
+   "prev": 3.2006675018
   },
   {
    "id": "hicp",
@@ -213,9 +213,9 @@
   },
   {
    "id": "eurusd",
-   "value": 1.082,
-   "period": "2026-12-11",
-   "prev": 1.0855
+   "value": 1.0754,
+   "period": "2026-12-14",
+   "prev": 1.082
   }
  ]
 }

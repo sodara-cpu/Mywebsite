@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:53+00:00",
+ "updated": "2026-12-16T17:06+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,12 @@
   }
  ],
  "items": [
+  {
+   "title": "L'ACPR, l'AMF et la Banque de France publient leur rapport concluant le premier test de résistance à l'échelle du système financier (« system-wide stress test ») français",
+   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lacpr-lamf-et-la-banque-de-france-publient-leur-rapport-concluant-le-premier-test-de-resistance?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
+   "source": "AMF",
+   "date": "2026-12-16T13:00+00:00"
+  },
   {
    "title": "Plan d'action « Femmes et investissement » l’AMF dévoile les résultats de ses études sur les freins et les leviers de l’investissement des femmes",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/plan-daction-femmes-et-investissement-lamf-devoile-les-resultats-de-ses-etudes-sur-les-freins-et-les?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
@@ -184,12 +190,6 @@
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-publie-ses-conclusions-sur-la-revision-du-reglement-sfdr?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
    "date": "2026-10-01T13:07+00:00"
-  },
-  {
-   "title": "L’AMF procède à deux nouvelles nominations au sein de son comité exécutif",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-procede-deux-nouvelles-nominations-au-sein-de-son-comite-executif?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-10-01T06:00+00:00"
   }
  ],
  "indicators": [
@@ -201,9 +201,9 @@
   },
   {
    "id": "y10",
-   "value": 3.1562197315,
-   "period": "2026-12-14",
-   "prev": 3.1660627265
+   "value": 3.1588528374,
+   "period": "2026-12-15",
+   "prev": 3.1562197315
   },
   {
    "id": "hicp",
@@ -213,9 +213,9 @@
   },
   {
    "id": "eurusd",
-   "value": 1.0733,
-   "period": "2026-12-15",
-   "prev": 1.0754
+   "value": 1.0704,
+   "period": "2026-12-16",
+   "prev": 1.0733
   }
  ]
 }

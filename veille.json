@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:54+00:00",
+ "updated": "2026-12-17T21:59+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,18 @@
   }
  ],
  "items": [
+  {
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+   "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "source": "BCE",
+   "date": "2026-12-17T14:00+00:00"
+  },
+  {
+   "title": "Monetary policy decisions",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "source": "BCE",
+   "date": "2026-12-17T13:15+00:00"
+  },
   {
    "title": "La Commission des sanctions de l’AMF inflige une sanction de 7 millions d’euros assortie d’un blâme à la société Crédit Lyonnais pour des manquements à ses obligations professionnelles",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-inflige-une-sanction-de-7-millions-deuros-assortie-dun-blame-la?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
@@ -144,18 +156,6 @@
    "date": "2026-12-01T08:00+00:00"
   },
   {
-   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-   "source": "BCE",
-   "date": "2026-11-30T14:30+00:00"
-  },
-  {
-   "title": "Piero Cipollone: Interview with The Asian Banker",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-   "source": "BCE",
-   "date": "2026-11-30T10:00+00:00"
-  },
-  {
    "title": "L'IA, la cybersécurité et la géopolitique, ainsi que la parité dans les instances de gouvernance, au cœur de l’édition 2026 du rapport annuel de l’AMF sur le gouvernement d’entreprise",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
@@ -195,9 +195,9 @@
  "indicators": [
   {
    "id": "dfr",
-   "value": 2.5,
-   "period": "2026-09-16",
-   "prev": 2.25
+   "value": 2.75,
+   "period": "2026-12-23",
+   "prev": 2.5
   },
   {
    "id": "y10",
@@ -213,9 +213,9 @@
   },
   {
    "id": "eurusd",
-   "value": 1.0704,
-   "period": "2026-12-16",
-   "prev": 1.0733
+   "value": 1.0711,
+   "period": "2026-12-17",
+   "prev": 1.0704
   }
  ]
 }

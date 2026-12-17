@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:43+00:00",
+ "updated": "2026-12-17T12:54+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,12 @@
   }
  ],
  "items": [
+  {
+   "title": "La Commission des sanctions de l’AMF inflige une sanction de 7 millions d’euros assortie d’un blâme à la société Crédit Lyonnais pour des manquements à ses obligations professionnelles",
+   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-inflige-une-sanction-de-7-millions-deuros-assortie-dun-blame-la?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
+   "source": "AMF",
+   "date": "2026-12-17T07:20+00:00"
+  },
   {
    "title": "L'ACPR, l'AMF et la Banque de France publient leur rapport concluant le premier test de résistance à l'échelle du système financier (« system-wide stress test ») français",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lacpr-lamf-et-la-banque-de-france-publient-leur-rapport-concluant-le-premier-test-de-resistance?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
@@ -184,12 +190,6 @@
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-encourage-les-plateformes-de-financement-participatif-renforcer-leurs-pratiques-pour-une?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
    "date": "2026-10-02T07:17+00:00"
-  },
-  {
-   "title": "L'AMF publie ses conclusions sur la révision du règlement SFDR",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-publie-ses-conclusions-sur-la-revision-du-reglement-sfdr?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-10-01T13:07+00:00"
   }
  ],
  "indicators": [
@@ -201,9 +201,9 @@
   },
   {
    "id": "y10",
-   "value": 3.1588528374,
-   "period": "2026-12-15",
-   "prev": 3.1562197315
+   "value": 3.1523735295,
+   "period": "2026-12-16",
+   "prev": 3.1588528374
   },
   {
    "id": "hicp",

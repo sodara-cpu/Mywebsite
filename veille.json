@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:11+00:00",
+ "updated": "2026-12-18T12:34+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,12 @@
   }
  ],
  "items": [
+  {
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "source": "BCE",
+   "date": "2026-12-18T09:00+00:00"
+  },
   {
    "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
    "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
@@ -150,12 +156,6 @@
    "date": "2026-12-02T08:26+00:00"
   },
   {
-   "title": "Piero Cipollone: Interview with The Banker",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-   "source": "BCE",
-   "date": "2026-12-01T08:00+00:00"
-  },
-  {
    "title": "L'IA, la cybersécurité et la géopolitique, ainsi que la parité dans les instances de gouvernance, au cœur de l’édition 2026 du rapport annuel de l’AMF sur le gouvernement d’entreprise",
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
@@ -201,9 +201,9 @@
   },
   {
    "id": "y10",
-   "value": 3.1523735295,
-   "period": "2026-12-16",
-   "prev": 3.1588528374
+   "value": 3.2139250102,
+   "period": "2026-12-17",
+   "prev": 3.1523735295
   },
   {
    "id": "hicp",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:27+00:00",
+ "updated": "2026-12-21T15:00+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,24 @@
   }
  ],
  "items": [
+  {
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "source": "BCE",
+   "date": "2026-12-21T11:00+00:00"
+  },
+  {
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "source": "BCE",
+   "date": "2026-12-21T11:00+00:00"
+  },
+  {
+   "title": "Philip R. Lane: The December 2026 monetary policy decision",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "source": "BCE",
+   "date": "2026-12-21T00:00+00:00"
+  },
   {
    "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
@@ -130,24 +148,6 @@
    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
    "source": "BCE",
    "date": "2026-12-02T17:30+00:00"
-  },
-  {
-   "title": "Philip R. Lane: Interview with Die Zeit",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-   "source": "BCE",
-   "date": "2026-12-02T16:00+00:00"
-  },
-  {
-   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-   "source": "BCE",
-   "date": "2026-12-02T15:00+00:00"
-  },
-  {
-   "title": "ECB publishes new digital euro progress report",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-   "source": "BCE",
-   "date": "2026-12-02T09:00+00:00"
   },
   {
    "title": "Les crypto-actifs : un investissement de plus en plus présent dans le portefeuille des Français",

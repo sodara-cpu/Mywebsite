@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:27+00:00",
+ "updated": "2026-12-22T13:53+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -11,6 +11,12 @@
   }
  ],
  "items": [
+  {
+   "title": "Le groupe stratégique Innovation et Tokenisation publie ses recommandations pour renforcer la compétitivité européenne dans la finance tokénisée",
+   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/le-groupe-strategique-innovation-et-tokenisation-publie-ses-recommandations-pour-renforcer-la?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
+   "source": "AMF",
+   "date": "2026-12-22T11:21+00:00"
+  },
   {
    "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
@@ -184,12 +190,6 @@
    "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/crypto-actifs-lautorite-des-marches-financiers-met-en-garde-le-public-contre-les-activites-de-8?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
    "source": "AMF",
    "date": "2026-10-19T08:35+00:00"
-  },
-  {
-   "title": "L'AMF encourage les plateformes de financement participatif à renforcer leurs pratiques pour une meilleure protection des investisseurs",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-encourage-les-plateformes-de-financement-participatif-renforcer-leurs-pratiques-pour-une?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-10-02T07:17+00:00"
   }
  ],
  "indicators": [
@@ -201,9 +201,9 @@
   },
   {
    "id": "y10",
-   "value": 3.235353582,
-   "period": "2026-12-18",
-   "prev": 3.2139250102
+   "value": 3.2558361778,
+   "period": "2026-12-21",
+   "prev": 3.235353582
   },
   {
    "id": "hicp",

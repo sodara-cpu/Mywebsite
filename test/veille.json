@@ -1,22 +1,12 @@
 {
- "updated": "2026-12-23T13:38+00:00",
+ "updated": "2026-12-23T22:52+00:00",
  "sources": [
   {
    "name": "BCE",
    "url": "https://www.ecb.europa.eu/rss/press.html"
-  },
-  {
-   "name": "AMF",
-   "url": "https://www.amf-france.org/fr/flux-rss/display/23"
   }
  ],
  "items": [
-  {
-   "title": "Le groupe stratégique Innovation et Tokenisation publie ses recommandations pour renforcer la compétitivité européenne dans la finance tokénisée",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/le-groupe-strategique-innovation-et-tokenisation-publie-ses-recommandations-pour-renforcer-la?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-12-22T11:21+00:00"
-  },
   {
    "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
@@ -60,24 +50,6 @@
    "date": "2026-12-17T13:15+00:00"
   },
   {
-   "title": "La Commission des sanctions de l’AMF inflige une sanction de 7 millions d’euros assortie d’un blâme à la société Crédit Lyonnais pour des manquements à ses obligations professionnelles",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-inflige-une-sanction-de-7-millions-deuros-assortie-dun-blame-la?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-12-17T07:20+00:00"
-  },
-  {
-   "title": "L'ACPR, l'AMF et la Banque de France publient leur rapport concluant le premier test de résistance à l'échelle du système financier (« system-wide stress test ») français",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lacpr-lamf-et-la-banque-de-france-publient-leur-rapport-concluant-le-premier-test-de-resistance?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-12-16T13:00+00:00"
-  },
-  {
-   "title": "Plan d'action « Femmes et investissement » l’AMF dévoile les résultats de ses études sur les freins et les leviers de l’investissement des femmes",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/plan-daction-femmes-et-investissement-lamf-devoile-les-resultats-de-ses-etudes-sur-les-freins-et-les?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-12-15T08:34+00:00"
-  },
-  {
    "title": "ECB selects design for new euro banknotes",
    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
    "source": "BCE",
@@ -90,18 +62,6 @@
    "date": "2026-12-14T15:00+00:00"
   },
   {
-   "title": "La Commission des sanctions de l'AMF sanctionne un conseiller en investissements financiers et son dirigeant pour un montant total de 380 000 euros",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-sanctionne-un-conseiller-en-investissements-financiers-et-son-14?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-12-11T08:06+00:00"
-  },
-  {
-   "title": "Gestion d'actifs : l'AMF poursuit ses initiatives pour renforcer la compétitivité de la Place financière française",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/gestion-dactifs-lamf-poursuit-ses-initiatives-pour-renforcer-la-competitivite-de-la-place-financiere?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-12-10T07:28+00:00"
-  },
-  {
    "title": "Frank Elderson: Interview with Milano Finanza",
    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
    "source": "BCE",
@@ -112,18 +72,6 @@
    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
    "source": "BCE",
    "date": "2026-12-09T17:30+00:00"
-  },
-  {
-   "title": "Protection des investisseurs : plusieurs mises en examen à la suite d’un signalement de l'AMF",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/protection-des-investisseurs-plusieurs-mises-en-examen-la-suite-dun-signalement-de-lamf?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-12-08T15:07+00:00"
-  },
-  {
-   "title": "Baromètre AMF 2026 : l'engouement pour l'investissement se confirme, les arnaques s'intensifient",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/barometre-amf-2026-lengouement-pour-linvestissement-se-confirme-les-arnaques-sintensifient?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-12-08T08:18+00:00"
   },
   {
    "title": "Philip R. Lane: Interview with Le Monde",
@@ -144,52 +92,10 @@
    "date": "2026-12-04T08:15+00:00"
   },
   {
-   "title": "L'AMF rend publique la transmission au Parquet national financier d’un rapport d’enquête sur l’information financière et le marché du titre SOLUTIONS 30",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lamf-rend-publique-la-transmission-au-parquet-national-financier-dun-rapport-denquete-sur?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-12-04T07:31+00:00"
-  },
-  {
    "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
    "source": "BCE",
    "date": "2026-12-02T17:30+00:00"
-  },
-  {
-   "title": "Les crypto-actifs : un investissement de plus en plus présent dans le portefeuille des Français",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/les-crypto-actifs-un-investissement-de-plus-en-plus-present-dans-le-portefeuille-des-francais?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-12-02T08:26+00:00"
-  },
-  {
-   "title": "L'IA, la cybersécurité et la géopolitique, ainsi que la parité dans les instances de gouvernance, au cœur de l’édition 2026 du rapport annuel de l’AMF sur le gouvernement d’entreprise",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lia-la-cybersecurite-et-la-geopolitique-ainsi-que-la-parite-dans-les-instances-de-gouvernance-au?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-11-24T08:15+00:00"
-  },
-  {
-   "title": "La Commission des sanctions de l’AMF sanctionne Auris Gestion et deux de ses dirigeants, pour un montant total de 700 000 euros, pour des manquements à leurs obligations professionnelles",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-la-commission-des-sanctions/la-commission-des-sanctions-de-lamf-sanctionne-auris-gestion-et-deux-de-ses-dirigeants-pour-un?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-11-20T08:07+00:00"
-  },
-  {
-   "title": "Révision du règlement MiCA : Les autorités françaises publient leurs propositions conjointes",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/revision-du-reglement-mica-les-autorites-francaises-publient-leurs-propositions-conjointes?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-10-21T08:21+00:00"
-  },
-  {
-   "title": "La SEC et l'AMF concluent un accord renforçant la coopération en matière de supervision des conseillers en investissement et de prestataires de services d'investissement",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/la-sec-et-lamf-concluent-un-accord-renforcant-la-cooperation-en-matiere-de-supervision-des?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-10-20T13:06+00:00"
-  },
-  {
-   "title": "Crypto-actifs : l'Autorité des marchés financiers met en garde le public contre les activités de plusieurs acteurs non autorisés",
-   "link": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/crypto-actifs-lautorite-des-marches-financiers-met-en-garde-le-public-contre-les-activites-de-8?at_medium=RSS feeds&at_campaign=Communiqués de presse&type=RSS",
-   "source": "AMF",
-   "date": "2026-10-19T08:35+00:00"
   }
  ],
  "indicators": [
@@ -213,9 +119,9 @@
   },
   {
    "id": "eurusd",
-   "value": 1.069,
-   "period": "2026-12-22",
-   "prev": 1.0707
+   "value": 1.0678,
+   "period": "2026-12-23",
+   "prev": 1.069
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:57+00:00",
+ "updated": "2026-12-24T13:43+00:00",
  "sources": [
   {
    "name": "BCE",
@@ -7,6 +7,12 @@
   }
  ],
  "items": [
+  {
+   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "source": "BCE",
+   "date": "2026-12-24T07:00+00:00"
+  },
   {
    "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
    "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
@@ -90,12 +96,6 @@
    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
    "source": "BCE",
    "date": "2026-12-04T08:15+00:00"
-  },
-  {
-   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-   "source": "BCE",
-   "date": "2026-12-02T17:30+00:00"
   }
  ],
  "indicators": [
@@ -107,9 +107,9 @@
   },
   {
    "id": "y10",
-   "value": 3.2798342713,
-   "period": "2026-12-22",
-   "prev": 3.2558361778
+   "value": 3.2953301081,
+   "period": "2026-12-23",
+   "prev": 3.2798342713
   },
   {
    "id": "hicp",
